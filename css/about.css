@@ -1,0 +1,92 @@
+/* About Section Styles */
+.about {
+  background-color: var(--secondary-color);
+  position: relative;
+}
+
+.about-content {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xxl);
+}
+
+.about-image {
+  flex: 1;
+  position: relative;
+}
+
+.about-image img {
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-lg);
+  width: 100%;
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text h3 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--primary-color);
+  margin-bottom: var(--spacing-md);
+  position: relative;
+  padding-bottom: var(--spacing-xs);
+}
+
+.about-text h3::after {
+  content: '';
+  position: absolute;
+  width: 60px;
+  height: 3px;
+  background-color: var(--accent-color);
+  bottom: 0;
+  left: 0;
+}
+
+.about-text p {
+  margin-bottom: var(--spacing-md);
+  color: var(--text-light);
+  line-height: 1.7;
+}
+
+.about-features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-lg);
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.feature i {
+  color: var(--success);
+  font-size: 1.2rem;
+}
+
+.feature span {
+  font-weight: 500;
+  color: var(--text-dark);
+}
+
+@media screen and (max-width: 992px) {
+  .about-content {
+    flex-direction: column;
+    gap: var(--spacing-xl);
+  }
+  
+  .about-text h3 {
+    font-size: 1.5rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .about-features {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-sm);
+  }
+}
